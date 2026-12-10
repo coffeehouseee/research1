@@ -142,7 +142,8 @@ def randomize(list):
 
 if st.session_state.step == 1:
     st.header("Welcome to the survey home page")
-    st.caption("When you press the button below, you'll be presented with two images and tasked with selecting which one you believe to not be AI-generated.")
+    st.caption("This survey was created with the intention to gather information regarding whether certain demographics' skills at detecting AI-generated media are inflated or deflated based on age, device, quality of the model, or other factors. Your data will not be used in any other context.")
+    st.caption("When you press the button below, you will be redirected to a page that requires you to list some information about yourself. Anyone under the age of 16 will not be permitted to take this survey. Afterwards, you will be redirected to the main survey of this website, where you will be tasked with identifying the AI-generated media among the two images presented.")
     st.button("Next", on_click=go_to_step2)
 
 if st.session_state.step == 2:
